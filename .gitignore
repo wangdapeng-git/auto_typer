@@ -1,4 +1,12 @@
-build/*
-dist/*
+build/
+dist/
+dist_archive/
+decoded_output/
+__pycache__/
 *.spec
 *.pyc
+tmp_*.txt
+debug_*.txt
+.DS_Store
+Thumbs.db
+@eaDir/
